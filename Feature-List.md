@@ -6,13 +6,13 @@
 * After being logged out users will be directed to the home page and a Log-in button will appear in the nav.
 * After being logged in users will be directed to the home page and a Sign-out button will appear in the nav.
  
-## Questions - Required 1st feature with Full CRUD
+## Posts
 * Logged-in users can POST new posts through the nav.
 * Logged-in users can GET all of their posts through their profile.
 * Logged-in users can update(PUT) their posts by a button available through looking a specific post.
 * Logged-in users can DELETE their posts with a button available through viewing a specific post.
 
-## Answers - Required 2nd feature with minumum Create,Read, and Delete
+## Comments
 * Logged-in users can POST new comments by a button available through viewing at a specific post.
 * Logged-in users can GET all of their comments through their profile.
 * Logged-in users can DELETE their comments with a button available through viewing a specific post.
